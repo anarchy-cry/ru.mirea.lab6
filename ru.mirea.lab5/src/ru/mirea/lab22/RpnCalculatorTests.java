@@ -32,7 +32,7 @@ public class RpnCalculatorTests {
     public static void main(String[] args) {
         RpnCalculatorModel calc = new RpnCalculatorModel();
 
-        System.out.println("=== Тесты корректных RPN-выражений ===");
+        System.out.println("Тесты корректных RPN-выражений");
         assertAlmostEquals("2 3 +", 5.0, calc.evaluate("2 3 +"));
         assertAlmostEquals("2 3 * 4 5 * +", 26.0, calc.evaluate("2 3 * 4 5 * +"));
         assertAlmostEquals("2 3 4 5 6 * + - /", 2.0 / (3.0 - (4.0 + 5.0 * 6.0)), calc.evaluate("2 3 4 5 6 * + - /"));
@@ -41,7 +41,7 @@ public class RpnCalculatorTests {
         assertAlmostEquals("Лишние пробелы:   10   2   -  ", 8.0, calc.evaluate("   10   2   -  "));
         assertAlmostEquals("Одно число: 42", 42.0, calc.evaluate("42"));
 
-        System.out.println("\n=== Защита от дурака-пользователя ===");
+        System.out.println("\nЗащита от дурака-пользователя");
         assertThrowsMessage("Избыток операций (1 2 + *)", () -> calc.evaluate("1 2 + *"),
                 "Невозможно выполнить POP для пустого стека");
         assertThrowsMessage("Один оператор (+)", () -> calc.evaluate("+"),

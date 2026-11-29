@@ -3,9 +3,6 @@ package ru.mirea.lab22;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-/**
- * Контроллер (MVC), связывающий CalculatorView и RpnCalculatorModel.
- */
 public class CalculatorController implements ActionListener {
     private final RpnCalculatorModel model;
     private final CalculatorView view;

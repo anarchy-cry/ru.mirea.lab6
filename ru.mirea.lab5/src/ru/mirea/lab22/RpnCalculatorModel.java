@@ -1,8 +1,6 @@
 package ru.mirea.lab22;
 
-/**
- * Модель (MVC) калькулятора выражений в обратной польской нотации (RPN).
- */
+
 public class RpnCalculatorModel {
     private static final int DEFAULT_STACK_SIZE = 128;
     private final int stackCapacity;

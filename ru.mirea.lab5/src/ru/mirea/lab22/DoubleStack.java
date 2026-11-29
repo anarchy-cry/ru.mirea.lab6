@@ -1,12 +1,9 @@
 package ru.mirea.lab22;
 
-/**
- * Стек вещественных чисел на основе массива с защитой от переполнения
- * и выхода указателя вершины (sp) в некорректные отрицательные значения.
- */
+
 public class DoubleStack {
     private final double[] data;
-    private int sp; // индекс верхнего элемента (-1, если стек пуст)
+    private int sp;
     private final int capacity;
 
     public DoubleStack(int capacity) {

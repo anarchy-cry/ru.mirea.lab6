@@ -9,7 +9,7 @@ public class Tester {
     }
 
     public static void main(String[] args) {
-        System.out.println("=== Тест ArrayQueueModule ===");
+        System.out.println("Тест ArrayQueueModule");
         ArrayQueueModule.clear();
         check("Изначально пуста", ArrayQueueModule.isEmpty() && ArrayQueueModule.size() == 0);
         for (int i = 1; i <= 12; i++) {
@@ -24,7 +24,7 @@ public class Tester {
         ArrayQueueModule.clear();
         check("После clear пуста", ArrayQueueModule.isEmpty());
 
-        System.out.println("\n=== Тест ArrayQueueADT ===");
+        System.out.println("\nТест ArrayQueueADT");
         ArrayQueueADT q1 = new ArrayQueueADT();
         ArrayQueueADT q2 = new ArrayQueueADT();
         ArrayQueueADT.enqueue(q1, 10);
@@ -37,7 +37,7 @@ public class Tester {
         check("q1.dequeue == 20", Integer.valueOf(20).equals(ArrayQueueADT.dequeue(q1)));
         check("q1 пуста, q2 нет", ArrayQueueADT.isEmpty(q1) && !ArrayQueueADT.isEmpty(q2));
 
-        System.out.println("\n=== Тест ArrayQueue (циклический сдвиг + ошибки) ===");
+        System.out.println("\nТест ArrayQueue (циклический сдвиг + ошибки)");
         ArrayQueue queue = new ArrayQueue();
         for (int round = 0; round < 3; round++) {
             for (int i = 0; i < 6; i++) {

@@ -6,9 +6,7 @@ import java.awt.event.ActionListener;
 import java.util.LinkedHashMap;
 import java.util.Map;
 
-/**
- * Представление (View) для GUI RPN-калькулятора (MVC, Swing + AWT).
- */
+
 public class CalculatorView extends JFrame {
     private final JTextField displayField;
     private final JLabel statusLabel;

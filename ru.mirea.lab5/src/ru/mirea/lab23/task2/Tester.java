@@ -1,7 +1,7 @@
 package ru.mirea.lab23.task2;
 public class Tester {
     private static void testQueue(String label, Queue q) {
-        System.out.println("=== Тест: " + label + " ===");
+        System.out.println("Тест: " + label );
         if (!q.isEmpty() || q.size() != 0) {
             throw new AssertionError("Новая очередь должна быть пуста");
         }

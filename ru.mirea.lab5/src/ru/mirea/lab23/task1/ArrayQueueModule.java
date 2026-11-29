@@ -21,11 +21,7 @@ public class ArrayQueueModule {
         head = 0;
     }
 
-    /**
-     * Предусловие: element != null
-     * Постусловие: size' = size + 1, a'_{size} = element,
-     *              для всех i из [0, size - 1]: a'_i = a_i
-     */
+
     public static void enqueue(Object element) {
         if (element == null) {
             throw new IllegalArgumentException("Элемент очереди не может быть null");
@@ -36,10 +32,7 @@ public class ArrayQueueModule {
         size++;
     }
 
-    /**
-     * Предусловие: size > 0
-     * Постусловие: R = a_0, очередь не изменена (size' = size, a'_i = a_i)
-     */
+
     public static Object element() {
         if (isEmpty()) {
             throw new IllegalStateException("Очередь пуста");
@@ -47,11 +40,7 @@ public class ArrayQueueModule {
         return elements[head];
     }
 
-    /**
-     * Предусловие: size > 0
-     * Постусловие: R = a_0, size' = size - 1,
-     *              для всех i из [0, size' - 1]: a'_i = a_{i + 1}
-     */
+
     public static Object dequeue() {
         if (isEmpty()) {
             throw new IllegalStateException("Очередь пуста");
@@ -63,26 +52,17 @@ public class ArrayQueueModule {
         return result;
     }
 
-    /**
-     * Предусловие: true
-     * Постусловие: R = size, очередь не изменена
-     */
+
     public static int size() {
         return size;
     }
 
-    /**
-     * Предусловие: true
-     * Постусловие: R = (size == 0), очередь не изменена
-     */
+
     public static boolean isEmpty() {
         return size == 0;
     }
 
-    /**
-     * Предусловие: true
-     * Постусловие: size' = 0
-     */
+
     public static void clear() {
         elements = new Object[INITIAL_CAPACITY];
         head = 0;
