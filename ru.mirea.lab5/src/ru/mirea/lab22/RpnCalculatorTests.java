@@ -57,7 +57,7 @@ public class RpnCalculatorTests {
         assertThrowsMessage("Неизвестный токен (2 abc +)", () -> calc.evaluate("2 abc +"),
                 "Некорректный токен");
 
-        System.out.println("\n=== Защита от дурака-программиста (DoubleStack) ===");
+        System.out.println("\nЗащита от дурака-программиста (DoubleStack)");
         assertThrowsMessage("Отрицательная емкость стека", () -> new DoubleStack(-3),
                 "положительным");
         assertThrowsMessage("Нулевая емкость стека", () -> new DoubleStack(0),

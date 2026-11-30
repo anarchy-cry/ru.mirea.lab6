@@ -24,11 +24,6 @@ public class ArrayQueueADT {
         queue.head = 0;
     }
 
-    /**
-     * Предусловие: queue != null && element != null
-     * Постусловие: queue.size' = queue.size + 1, a'_{queue.size} = element,
-     *              для всех i из [0, queue.size - 1]: a'_i = a_i
-     */
     public static void enqueue(ArrayQueueADT queue, Object element) {
         checkQueue(queue);
         if (element == null) {
@@ -40,10 +35,6 @@ public class ArrayQueueADT {
         queue.size++;
     }
 
-    /**
-     * Предусловие: queue != null && queue.size > 0
-     * Постусловие: R = a_0, очередь не изменена
-     */
     public static Object element(ArrayQueueADT queue) {
         checkQueue(queue);
         if (isEmpty(queue)) {
@@ -52,11 +43,7 @@ public class ArrayQueueADT {
         return queue.elements[queue.head];
     }
 
-    /**
-     * Предусловие: queue != null && queue.size > 0
-     * Постусловие: R = a_0, queue.size' = queue.size - 1,
-     *              для всех i из [0, queue.size' - 1]: a'_i = a_{i + 1}
-     */
+
     public static Object dequeue(ArrayQueueADT queue) {
         checkQueue(queue);
         if (isEmpty(queue)) {
@@ -69,28 +56,18 @@ public class ArrayQueueADT {
         return result;
     }
 
-    /**
-     * Предусловие: queue != null
-     * Постусловие: R = queue.size, очередь не изменена
-     */
     public static int size(ArrayQueueADT queue) {
         checkQueue(queue);
         return queue.size;
     }
 
-    /**
-     * Предусловие: queue != null
-     * Постусловие: R = (queue.size == 0), очередь не изменена
-     */
+
     public static boolean isEmpty(ArrayQueueADT queue) {
         checkQueue(queue);
         return queue.size == 0;
     }
 
-    /**
-     * Предусловие: queue != null
-     * Постусловие: queue.size' = 0
-     */
+
     public static void clear(ArrayQueueADT queue) {
         checkQueue(queue);
         queue.elements = new Object[INITIAL_CAPACITY];
